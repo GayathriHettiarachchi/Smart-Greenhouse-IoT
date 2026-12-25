@@ -65,9 +65,20 @@ This experience helped me improve my practical understanding of IoT, sensor tech
 - **Project Type:** Academic Group Project
 - **Team Size:** 6 Members
 
+## 🎥 Project Demonstration
+
+[Watch Smart Greenhouse Demonstration](https://youtube.com/shorts/du2IDlY40mA)
+
 ## 📷 Project Gallery
 
-Project photos and demonstration videos will be added here.
+### Team Members
+![Team Members](images/Team.jpg.jpeg)
+
+### Project Components
+![Project Components](images/collection.jpg.jpeg)
+
+### Smart Greenhouse Project
+![Smart Greenhouse](images/greenhouse.jpg.jpeg)
 
 ## 🌱 Learning Outcomes
 
@@ -79,7 +90,7 @@ Project photos and demonstration videos will be added here.
 - Explored the use of technology in smart agriculture.
 
 
-\<p align="center">   \<i>Exploring Technology, Building Solutions, and Growing Together.\</i> 🌱 \</p>
+
 
 
 
